@@ -1,3 +1,7 @@
+Here is a minimal sample that works in jsfiddle and similar tools/
+It uses polymer paper-input, paper-button and paper-drop-down-menu elements.
+<https://jsfiddle.net/paganaye/h932rkr8/5/>
+
     <script src="https://rawgit.com/thomellis/polymer-cdn/master/lib/webcomponentsjs/webcomponents-lite.min.js"></script>
     <link rel="import" href="https://rawgit.com/thomellis/polymer-cdn/master/lib/polymer/polymer.html">
     <link rel="import" href="https://rawgit.com/thomellis/polymer-cdn/master/lib/paper-button/paper-button.html">
